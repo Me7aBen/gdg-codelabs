@@ -129,15 +129,7 @@ agy "Responde solo esto: listo"
 android init
 ```
 
-Verás algo como:
-```
-✓ Android SDK detected
-✓ Created .agent/skills/ directory
-✓ Installed skill: android-cli
-✓ Environment ready for agentic development
-```
-
-> **¿Qué hizo ese comando?** Detectó tu instalación del Android SDK y preparó el entorno para que el agente pueda interactuar con él.
+> **¿Qué hizo ese comando?** Detectó tu instalación del Android SDK, preparó el entorno e instaló la skill `android-cli` para los agentes de tu computadora, así saben usar el CLI. Puedes comprobarlo con `android info`.
 
 ## Paso 2 — Define tu app con el agente
 Duration: 0:10:00
@@ -202,19 +194,19 @@ Elige un nombre para tu app sin espacios (usa CamelCase) y un paquete en formato
 
 ```bash
 cd ~/Proyectos
-android create --name=TuApp --package=com.tunombre.tuapp
+android create --name=TuApp --application-id=com.tunombre.tuapp --output=TuApp
 cd TuApp
 ```
 
-> **¿Qué hizo ese comando?** Descargó la plantilla oficial más reciente de Google con Android Gradle Plugin 9 y Kotlin 2.0 — configuración que antes tomaba 30 minutos manual.
+> **¿Qué hizo ese comando?** Descargó la plantilla oficial más reciente de Google (con Compose) con Android Gradle Plugin 9 y Kotlin 2.3 — configuración que antes tomaba 30 minutos manual.
 
 ### Instalar las Android Skills
 
 ```bash
-android skills add --all
+android skills add --all --project=.
 ```
 
-Las Android Skills son archivos de instrucciones en texto plano que le enseñan al agente las mejores prácticas actuales de Android. Con estas instaladas, el agente va a generar código moderno y correcto en lugar de código desactualizado.
+Las Android Skills (unas 40 oficiales, en `.agents/skills/` dentro de tu proyecto) son archivos de instrucciones en texto plano que le enseñan al agente las mejores prácticas actuales de Android. Con estas instaladas, el agente va a generar código moderno y correcto en lugar de código desactualizado.
 
 ### Crear el archivo de contexto
 
@@ -239,7 +231,7 @@ touch AGENTS.md
 
 ## Reglas
 - Todo el código en Kotlin
-- Seguir las Android Skills instaladas en .agent/skills/
+- Seguir las Android Skills instaladas en .agents/skills/
 ```
 
 > **¿Por qué este archivo?** El agente lee `AGENTS.md` al inicio de cada sesión. Sin él, el agente empieza cada conversación sin contexto y puede tomar decisiones inconsistentes.
@@ -460,9 +452,9 @@ curl -fsSL https://antigravity.google/cli/install.sh | bash   # macOS / Linux
 android init
 
 # Por proyecto nuevo
-android create --name=TuApp --package=com.tunombre.tuapp
+android create --name=TuApp --application-id=com.tunombre.tuapp --output=TuApp
 cd TuApp
-android skills add --all
+android skills add --all --project=.
 # → crear AGENTS.md con contexto de la app
 
 # Flujo de construcción

@@ -143,15 +143,7 @@ agy "Responde solo esto: configuración correcta"
 android init
 ```
 
-Verás algo como:
-```
-✓ Android SDK detected
-✓ Created .agent/skills/ directory
-✓ Installed skill: android-cli
-✓ Environment ready for agentic development
-```
-
-> **¿Qué hizo ese comando?** Detectó dónde tienes instalado el Android SDK, creó una carpeta especial llamada `.agent/skills/` en tu sistema, y descargó la primera instrucción para el agente: cómo usar el Android CLI.
+> **¿Qué hizo ese comando?** Detectó dónde tienes instalado el Android SDK, preparó la configuración del CLI e instaló la primera skill para los agentes que tengas en tu computadora: `android-cli`, que les enseña a usar el Android CLI. Puedes comprobar tu entorno con `android info`.
 
 ## Paso 2 — Habla con la IA sobre tu app
 Duration: 0:10:00
@@ -264,34 +256,33 @@ Duration: 0:08:00
 
 ```bash
 cd ~/Proyectos   # o la carpeta que prefieras
-android create --name=PomodoroTec --package=com.gdg.pomodorotec
+android create --name=PomodoroTec --application-id=com.gdg.pomodorotec --output=PomodoroTec
 cd PomodoroTec
 ```
 
-> **¿Qué hizo ese comando?** Descargó la plantilla oficial más reciente de Google y generó el esqueleto completo del proyecto con Android Gradle Plugin 9 y Kotlin 2.0. Lo que antes tomaba 30 minutos de configuración manual, tomó segundos.
+> **¿Qué hizo ese comando?** Descargó la plantilla oficial más reciente de Google (`empty-activity`, con Compose) y generó el esqueleto completo del proyecto con Android Gradle Plugin 9 y Kotlin 2.3. Con `android create --list` ves las plantillas disponibles. Lo que antes tomaba 30 minutos de configuración manual, tomó segundos.
 
 ### Instalar las Android Skills
 
 ```bash
-android skills add --all
+android skills add --all --project=.
 ```
 
-Verás algo como:
+Verás una línea por skill, algo como:
 ```
-✓ Installed skill: android-cli
-✓ Installed skill: edge-to-edge
-✓ Installed skill: navigate-xml-views-to-jetpack-compose
-✓ Installed skill: agp-9-upgrade
-✓ Installed skill: navigation-3
-✓ Installed skill: r8-analyzer
-✓ 6 skills installed in .agent/skills/
+Skill 'navigation-3' installed to .../PomodoroTec/.agents/skills/navigation-3
+Skill 'edge-to-edge' installed to .../PomodoroTec/.agents/skills/edge-to-edge
+Skill 'agp-9-upgrade' installed to .../PomodoroTec/.agents/skills/agp-9-upgrade
+...
 ```
 
-Cada línea es un archivo de instrucciones que el agente leerá automáticamente cuando la tarea lo requiera.
+Son unas 40 skills oficiales (la lista crece con cada versión). Cada una es un archivo de instrucciones que el agente leerá automáticamente cuando la tarea lo requiera. Con `--project=.` quedan dentro del proyecto, así viajan con tu repositorio; sin esa opción se instalan para los agentes que el CLI detecte en tu computadora.
+
+> **Tip:** `android skills list` muestra todas las skills disponibles y `android skills find navigation` busca por tema.
 
 **¿Quieres ver qué hay dentro?**
 ```bash
-cat .agent/skills/edge-to-edge/SKILL.md
+cat .agents/skills/edge-to-edge/SKILL.md
 ```
 
 Verás texto plano en Markdown: instrucciones escritas para la IA, no código.
@@ -323,7 +314,7 @@ El usuario trabaja 25 minutos, descansa 5 minutos, y la app lleva el registro.
 
 ## Reglas
 - Todo el código en Kotlin
-- Seguir las Android Skills instaladas en .agent/skills/
+- Seguir las Android Skills instaladas en .agents/skills/
 ```
 
 > **¿Por qué este archivo?** El agente lee `AGENTS.md` al inicio de cada conversación. Sin él, el agente podría olvidar el contexto entre sesiones y generar código inconsistente.
@@ -342,7 +333,7 @@ PomodoroTec/
 │   │   └── MainActivity.kt
 │   ├── res/
 │   └── AndroidManifest.xml
-├── .agent/skills/
+├── .agents/skills/
 ├── AGENTS.md
 └── build.gradle.kts
 ```
@@ -654,7 +645,7 @@ Usa Glance, la librería moderna de widgets para Compose.
 ```
 Crea una Skill personalizada para PomodoroTec que le enseñe a
 cualquier agente las convenciones específicas de este proyecto.
-Agrégala en .agent/skills/pomodorotec-conventions/SKILL.md
+Agrégala en .agents/skills/pomodorotec-conventions/SKILL.md
 ```
 
 ## Referencia rápida de comandos
@@ -667,9 +658,9 @@ curl -fsSL https://antigravity.google/cli/install.sh | bash   # macOS / Linux
 android init
 
 # Por proyecto nuevo
-android create --name=NombreApp --package=com.paquete.app
+android create --name=NombreApp --application-id=com.paquete.app --output=NombreApp
 cd NombreApp
-android skills add --all
+android skills add --all --project=.
 
 # Flujo diario
 agy                       # iniciar el agente
