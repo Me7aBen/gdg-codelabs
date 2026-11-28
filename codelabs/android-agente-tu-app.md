@@ -17,6 +17,8 @@ El agente de IA se encarga de las decisiones técnicas — qué librerías usar,
 
 Al terminar habrás instalado tu app en un emulador Android y la habrás probado en vivo.
 
+> **¿No puedes instalar nada en tu computadora?** Haz la versión en el navegador: [Tu app Android con IA, sin instalar nada](https://me7aben.github.io/gdg-codelabs/android-ia-sin-instalar/), con Google AI Studio.
+
 ### Lo que aprenderás
 
 - Cómo definir una app de manera que un agente de IA pueda construirla
