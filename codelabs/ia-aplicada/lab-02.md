@@ -1,5 +1,5 @@
 id: ia-aplicada-lab-02
-summary: Laboratorio 2 del curso IA Aplicada a Tareas Laborales y Académicas. Investiga los KPI y buenas prácticas del sector de tu escenario con investigación profunda, verifica cada cita con un semáforo, redacta un informe breve y crea tu asistente reutilizable (Gem, agente de Copilot o GPT).
+summary: Laboratorio 2 del curso IA Aplicada a Tareas Laborales y Académicas. Investiga los KPI y buenas prácticas del sector de tu escenario con investigación profunda, verifica cada cita con un semáforo, redacta un informe breve y crea tu asistente reutilizable (Skill o Gem de Gemini, agente de Copilot o GPT).
 status: Published
 authors: Benjamin Pareja
 categories: IA, Productividad
@@ -28,7 +28,7 @@ En este laboratorio harás dos cosas:
 | Requisito | Detalle |
 |---|---|
 | Herramienta de investigación | Deep Research de Gemini (recomendado; gratis con límite mensual), Deep Research de ChatGPT (versión ligera con pocos usos en el plan gratis) o el agente Investigador (Researcher) de Copilot si tu cuenta lo tiene. |
-| Herramienta para el asistente | Gem de Gemini (gratis con cuenta Google), agente de Copilot Chat (cuenta de trabajo o estudio) o GPT personalizado (crearlo requiere ChatGPT de pago). |
+| Herramienta para el asistente | Skill o Gem de Gemini (gratis con cuenta Google), agente de Copilot Chat (cuenta de trabajo o estudio) o GPT personalizado (crearlo requiere ChatGPT de pago). |
 | Ficha de evidencia | El Word de la tarea "Laboratorio 2" del LMS. Si no tienes Word, ábrela en Google Docs. |
 | Procesador de texto | Word o Google Docs para redactar el informe breve. |
 | Tu contexto | El mismo del Laboratorio 1: tu trabajo o área, o un escenario de ejemplo (control de equipos, logística o asistencia). |
@@ -43,7 +43,7 @@ En este laboratorio harás dos cosas:
 | Parte | Resultado |
 |---|---|
 | **A. Investigación** | Informe breve con 3 a 5 KPI, 3 buenas prácticas y al menos 3 referencias verificadas. |
-| **B. Asistente** | Un Gem, agente o GPT con instrucciones de 5 elementos, probado con 2 pedidos. |
+| **B. Asistente** | Una Skill, Gem, agente o GPT con instrucciones de 5 elementos, probado con 2 pedidos. |
 
 ## Plantea tu pregunta y lanza la investigación
 Duration: 0:10:00
@@ -345,14 +345,16 @@ Duration: 0:10:00
 
 Elige **una** opción, según la cuenta que tengas.
 
-### Opción A — Gem de Gemini (recomendada, gratis)
+### Opción A — Skill o Gem de Gemini (recomendada, gratis)
+
+> **Nota de actualización (dic 2026 – jun 2027):** Google está reemplazando **Gems** por **Skills** en Gemini (instrucciones reutilizables que puedes invocar con `/` en cualquier chat). En cuentas personales, Gems se retira el **17 de diciembre de 2026**; en cuentas de **Google Workspace for Education**, los Gems siguen disponibles al menos hasta el **1 de junio de 2027** (y en cuentas empresariales hasta al menos marzo de 2027). Usa la opción que aparezca en tu cuenta:
 
 1. Entra a gemini.google.com con tu cuenta Google.
-2. En el menú lateral, abre la sección de **Gems** (Gem manager) y elige crear un **nuevo Gem**.
-3. Escribe el **nombre** de tu asistente.
-4. Pega tus instrucciones en el campo de **instrucciones**.
-5. (Opcional) En la sección de **conocimiento**, sube tu informe breve para que lo consulte siempre.
-6. Prueba en la vista previa y, cuando funcione, **guarda**.
+2. En el menú lateral, abre **Skills** (cuentas personales / actualizadas) o **Gems** (cuentas educativas o institucionales) y elige crear una **nueva Skill** o **nuevo Gem**.
+3. Escribe el **nombre** de tu asistente (en Skills, este nombre te servirá para invocarlo luego con `/`).
+4. Pega tus instrucciones de 5 elementos en el campo de **instrucciones**.
+5. (Opcional) Adjunta o añade en **conocimiento** tu informe breve para que lo consulte siempre.
+6. Prueba tu asistente (en Skills, abre un chat y escribe `/` para invocarlo; en Gems, usa la vista previa) y, cuando funcione, **guarda**.
 
 ### Opción B — Agente de Copilot Chat (cuenta de trabajo o estudio)
 

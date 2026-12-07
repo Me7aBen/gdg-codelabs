@@ -1,5 +1,5 @@
 id: vibe-coding-xr
-summary: Crea tu primera experiencia de realidad extendida usando solo lenguaje natural. Con el XR Blocks Gem de Gemini generarás una escena XR interactiva con física y la publicarás en una URL pública. Incluye marco teórico completo sobre XR, WebXR y el ecosistema de Google.
+summary: Crea tu primera experiencia de realidad extendida usando solo lenguaje natural. Con Gemini y XR Blocks (vía Google AI Studio, Skill o Gem) generarás una escena XR interactiva con física y la publicarás en una URL pública. Incluye marco teórico completo sobre XR, WebXR y el ecosistema de Google.
 status: Published
 authors: Benjamin Pareja
 categories: AI, XR, WebXR, Gemini
@@ -45,7 +45,7 @@ Este codelab acompaña la charla **«Vibe Coding XR: Creando experiencias inmers
 | Qué necesitas | Para qué |
 |---|---|
 | **Google Chrome** (versión 136 o superior) | WebXR funciona mejor en Chrome |
-| **Cuenta de Google** | Para acceder a Gemini y al XR Blocks Gem |
+| **Cuenta de Google** | Para acceder a Gemini y XR Blocks (Google AI Studio, Skill o Gem) |
 | **Cuenta de GitHub** | Para publicar la experiencia en GitHub Pages |
 
 Verifica la versión de Chrome abriendo `chrome://version` en la barra de direcciones. Debe mostrar `136.x.x.x` o superior. Si es anterior, actualiza desde `chrome://settings/help`.
@@ -323,39 +323,39 @@ XR Blocks introduce el concepto de **Reality Model**: trata al usuario, el mundo
 - Sitio oficial: [xrblocks.github.io](https://xrblocks.github.io)
 - Paper técnico: [arxiv.org/abs/2603.24591](https://arxiv.org/abs/2603.24591)
 
-## Paso 1 — Acceder al XR Blocks Gem
+## Paso 1 — Acceder a XR Blocks con Gemini
 Duration: 0:05:00
 
-El XR Blocks Gem es una versión de Gemini preconfigurada con instrucciones especializadas para generar código WebXR válido usando XR Blocks. Lo accedes directamente desde el navegador.
+Para generar código WebXR válido con **XR Blocks**, usamos Gemini configurado con las instrucciones especializadas del framework.
 
-### Opción A — Acceso directo al Gem (recomendado)
+> **Actualización sobre Gems y Skills en Gemini (dic 2026 – jun 2027):** Google está retirando los **Gems** y reemplazándolos por **Skills** (instrucciones modulares reutilizables que se invocan con `/` en cualquier chat de Gemini). En **cuentas personales**, el acceso a Gems finaliza el **17 de diciembre de 2026**; en **Workspace Business/Enterprise** la transición comienza no antes del **1 de marzo de 2027**; y en **Google Workspace for Education**, no antes del **1 de junio de 2027**. Por eso abajo tienes tanto la ruta vía **Google AI Studio / Skills** como la ruta con **Gems** (si tu cuenta educativa aún los muestra).
 
-Abre Chrome y ve a:
+### Opción A — Desde XR Blocks y Google AI Studio Build (recomendada y vigente para todas las cuentas)
+
+1. Abre Chrome y entra al sitio oficial del proyecto: [xrblocks.github.io](https://xrblocks.github.io/) (o el repositorio [github.com/google/xrblocks](https://github.com/google/xrblocks)).
+2. Sigue el acceso a **Google AI Studio Build** con XR Blocks o copia el prompt/instrucciones base del framework para usarlas directamente en Gemini (Canvas o como una **Skill** reutilizable invocable con `/`).
+
+### Opción B — Acceso al XR Blocks Gem (cuentas de Workspace for Education / institucionales con Gems activos)
+
+Si tu cuenta todavía tiene **Gems** habilitados, abre Chrome y ve a:
 
 ```
 https://xrblocks.github.io/gem
 ```
 
-Esta página explica cómo cargar el Gem en Gemini y tiene acceso directo.
+O entra a [gemini.google.com](https://gemini.google.com), busca **Gems** (o **Skills**) en el panel izquierdo y abre **XR Blocks**.
 
-### Opción B — Desde Gemini
+### Elegir el modelo Pro
 
-1. Ve a [gemini.google.com](https://gemini.google.com)
-2. En el panel izquierdo, busca **"Gems"** y haz clic
-3. Busca **"XR Blocks"** en la galería de Gems
-4. Selecciona el Gem y haz clic en **"Abrir Gem"**
+Antes de escribir tu primer prompt:
 
-### Activar Pro Mode
+1. Busca el selector de modelo (generalmente en la esquina inferior del chat o panel de AI Studio)
+2. Selecciona la **versión Gemini Pro más reciente disponible**
+3. Los modelos Pro mejoran significativamente la tasa de éxito en el primer intento
 
-Dentro del Gem, antes de escribir tu primer prompt:
+> **Nota:** Si tu cuenta no tiene acceso a modelos Pro, también funciona con Gemini Flash, aunque puede requerir un par de iteraciones adicionales.
 
-1. Busca el selector de modelo (generalmente en la esquina inferior del chat)
-2. Cambia a **Gemini 1.5 Pro** o la versión Pro disponible
-3. Pro Mode mejora significativamente la tasa de éxito en el primer intento
-
-> **Nota:** Si tu cuenta no tiene acceso a modelos Pro, el Gem también funciona con Gemini Flash, pero puede requerir más iteraciones.
-
-### Verificar que el Gem está activo
+### Verificar que el entorno está listo
 
 Envía este mensaje:
 
@@ -363,7 +363,7 @@ Envía este mensaje:
 Hola, ¿estás configurado como experto en XR Blocks?
 ```
 
-Si el Gem está activo, la respuesta mencionará XR Blocks, WebXR o Three.js.
+Si las instrucciones están activas, la respuesta mencionará XR Blocks, WebXR o Three.js.
 
 ## Paso 2 — Tu primera escena XR
 Duration: 0:10:00

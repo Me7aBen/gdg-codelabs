@@ -558,7 +558,7 @@ Duration: 0:03:00
 
 Retos opcionales para llevar tu proyecto un paso más allá:
 
-- **Crea un revisor de reportes:** arma un asistente reutilizable (un Gem en Gemini, un agente en Copilot Chat o un GPT personalizado si tienes plan de pago de ChatGPT) con esta rúbrica como instrucción. Pásale tu reporte y compara su evaluación con la tuya.
+- **Crea un revisor de reportes:** arma un asistente reutilizable (una Skill o un Gem en Gemini, un agente en Copilot Chat o un GPT personalizado si tienes plan de pago de ChatGPT) con esta rúbrica como instrucción. Pásale tu reporte y compara su evaluación con la tuya.
 - **Agrega un mes más:** genera abril de 2026 con el mismo prompt de la S4, añádelo a tu Excel y actualiza tu dashboard. ¿Se mantiene tu hallazgo?
 - **Página de detalle:** agrega una segunda página al dashboard con el detalle por equipo, transportista o área.
 - **Publica hoy:** no esperes. Sube tu publicación de LinkedIn o tu repositorio de GitHub y comparte el enlace con el grupo.
