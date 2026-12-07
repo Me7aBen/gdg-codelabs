@@ -31,6 +31,15 @@ Pero antes de llegar ahí, vamos a construir el contexto teórico. ¿Qué es XR?
 - Cómo escribir prompts efectivos para crear experiencias espaciales
 - Cómo publicar el resultado en una URL pública accesible desde cualquier dispositivo
 
+### Recursos complementarios
+
+Este codelab acompaña la charla **«Vibe Coding XR: Creando experiencias inmersivas con Gemini y sin escribir código»** (Build with AI Arequipa 2026):
+
+- **Grabación de la charla** (empieza en 3:10:30): [Ver en YouTube](https://www.youtube.com/live/Je_P_UntRfY?t=11430)
+- **Diapositivas:** [Ver en Google Slides](https://docs.google.com/presentation/d/18oVykWABqiI-a7yWecD8lMrFB8A7Mu8vllV8Lapjhx4/edit?usp=sharing)
+- **Página del evento:** [Build with AI Arequipa 2026 (GDG Arequipa)](https://gdg.community.dev/events/details/google-gdg-arequipa-presents-build-with-ia-arequipa/)
+- **Resumen de la serie Build with AI 2026:** [xrlabs.lat/es/talks/build-with-ai-2026](https://xrlabs.lat/es/talks/build-with-ai-2026)
+
 ### Requisitos previos
 
 | Qué necesitas | Para qué |

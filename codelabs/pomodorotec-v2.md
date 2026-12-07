@@ -25,6 +25,16 @@ Al terminar habrás construido una app real, corriendo en un emulador real. No u
 - Cómo el agente te ayuda a **generar los prompts de construcción** a partir de una descripción simple
 - Cómo ejecutar y probar la app en un emulador
 
+### Recursos complementarios
+
+Este codelab acompaña la charla **«Tu próxima app Android la construyes conversando: Android Skills en acción»** (Build with AI Tacna 2026):
+
+- **Grabación de la charla:** [Ver en YouTube](https://youtu.be/BWhkhaAl93A)
+- **Diapositivas:** [Ver en Google Slides](https://docs.google.com/presentation/d/1kgwt4NUWpRHeR1nYF2hnqKHgvfDsz7PrIDthu2E_GzU/edit?usp=sharing)
+- **Repositorio de referencia:** [github.com/Me7aBen/PomodoroTec-V2](https://github.com/Me7aBen/PomodoroTec-V2)
+- **Página del evento:** [Build with AI Tacna 2026 (GDG Tacna)](https://gdg.community.dev/events/details/google-gdg-tacna-presents-build-with-ai-tacna-2026/)
+- **Resumen de la serie Build with AI 2026:** [xrlabs.lat/es/talks/build-with-ai-2026](https://xrlabs.lat/es/talks/build-with-ai-2026)
+
 ### Requisitos previos
 
 Antes de comenzar, necesitas tener instalado:

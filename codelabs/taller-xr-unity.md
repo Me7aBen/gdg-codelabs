@@ -15,6 +15,11 @@ Este codelab es la guía práctica del taller XR que acompaña las semanas 9-11 
 
 **Duración total:** 3.5 horas
 
+### Recursos complementarios
+
+- **Proyectos finales de la cohorte I:** [Ver en itch.io](https://itch.io/jam/universos-virtuales-cohorte-i/entries)
+- **Charla complementaria sobre Android XR (I/O Extended Arequipa 2026):** [Grabación en YouTube (desde 3:36:16)](https://www.youtube.com/live/qSpOvR_XgXM?t=12976) · [Diapositivas en Google Slides](https://docs.google.com/presentation/d/1dx0TU6kQpD6UTZhHgufAyyIVO67yA-Zt2N3PXZKUQQA/edit?usp=sharing) · [Página resumen](https://xrlabs.lat/es/talks/android-xr-io-extended-arequipa-2026)
+
 ### Dispositivos disponibles en el salón
 
 | Dispositivo | Cantidad | Tipo XR | Track |

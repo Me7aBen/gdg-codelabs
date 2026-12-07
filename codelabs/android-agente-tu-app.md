@@ -26,6 +26,14 @@ Al terminar habrás instalado tu app en un emulador Android y la habrás probado
 - Qué son las **Android Skills** y por qué hacen que el agente genere código correcto
 - Cómo ejecutar tu app en un emulador virtual sin hardware real
 
+### Recursos complementarios
+
+Este codelab acompaña el **Workshop: Build with IA — taller práctico de Android Skills** (GDG Arequipa, 2026):
+
+- **Página del evento:** [Workshop: Build with IA (GDG Arequipa)](https://gdg.community.dev/events/details/google-gdg-arequipa-presents-workshop-build-with-ia/)
+- **Charla complementaria sobre Android Skills (Build with AI Tacna 2026):** [Grabación en YouTube](https://youtu.be/BWhkhaAl93A) · [Diapositivas en Google Slides](https://docs.google.com/presentation/d/1kgwt4NUWpRHeR1nYF2hnqKHgvfDsz7PrIDthu2E_GzU/edit?usp=sharing)
+- **Resumen de la serie Build with AI 2026:** [xrlabs.lat/es/talks/build-with-ai-2026](https://xrlabs.lat/es/talks/build-with-ai-2026)
+
 ### Requisitos previos
 
 | Herramienta | Estado |
